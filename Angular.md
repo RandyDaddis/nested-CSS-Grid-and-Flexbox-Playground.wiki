@@ -16,7 +16,7 @@ For the benefit of developers who are not familiar with Angular, I would like to
 
  - this is the main component and is embedded into index.html at run-time
  - this is where components and routing is added to the application.
- - "<router-outlet>" - Angular's SPA placeholder
+ - "router-outlet" element - Angular's SPA placeholder
 
 
 1. Install Angular
