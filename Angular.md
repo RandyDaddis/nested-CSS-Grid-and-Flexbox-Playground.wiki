@@ -29,7 +29,7 @@ For the benefit of developers who are not familiar with Angular, I would like to
 
 2. Create Angular Application
 
-    ng new spa --routing
+    'ng new spa --routing'
 
 3. Start Angular Application
 
