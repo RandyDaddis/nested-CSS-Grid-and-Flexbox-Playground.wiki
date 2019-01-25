@@ -1,6 +1,21 @@
 For the benefit of developers who are not familiar with Angular, I would like to present the following:
 
->**ToDo**
+# The HTML and CSS are contained in Angular Components:
+
+ - spa/src/app/nested-css-grids-0
+ - spa/src/app/nested-css-grids-1
+ - spa/src/app/nested-css-grids-2
+
+# Angular Component Architecture:
+
+ - .html - contains HTML
+ - .css | .scss | .less - contains CSS
+ - .ts - contains TypeScript code for the component
+
+# app.component = Angular "magic"
+
+ - this is where embedded into index.html at run-time
+ - this is where I have added the layout component examples
 
 1. Install Angular
 
