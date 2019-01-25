@@ -24,4 +24,4 @@ For the benefit of developers who are not familiar with Angular, I would like to
 
 # Angular Application Structure:
 
-![Angular Application File Structure](https://github.com/RandyDaddis/nested-CSS-Grid-and-Flexbox-Playground/s/spa/src/assets/Angular Application Structure.png)
+[Angular Application File Structure](https://github.com/RandyDaddis/nested-CSS-Grid-and-Flexbox-Playground/s/spa/src/assets/Angular Application Structure.png)
