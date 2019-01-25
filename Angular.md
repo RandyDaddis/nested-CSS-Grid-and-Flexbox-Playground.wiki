@@ -16,11 +16,12 @@ For the benefit of developers who are not familiar with Angular, I would like to
 
 3. Start Angular Application
 
-    ng serve
+    'ng serve'
 
 4. Browser
 
-    localhost:4200
+    'localhost:4200'
 
 # Angular Application Structure:
 
+![Angular Application File Structure](https://github.com/RandyDaddis/nested-CSS-Grid-and-Flexbox-Playground/s/spa/src/assets/Angular Application Structure.png)
