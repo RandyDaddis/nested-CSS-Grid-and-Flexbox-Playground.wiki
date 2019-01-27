@@ -12,19 +12,19 @@
 
 # Install Angular Globally
 
-    npm install -g @angular/cli
+    >npm install -g @angular/cli
 
 4. Create Angular Application
 
-    'ng new spa --routing'
+    >ng new spa --routing
 
 5. Start Angular Application
 
-    'ng serve'
+    >ng serve
 
 6. Browser
 
-    'localhost:4200'
+    >localhost:4200
 
 # Angular Application Structure:
 
