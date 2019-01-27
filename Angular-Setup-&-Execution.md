@@ -25,8 +25,3 @@
 6. Browser
 
     >localhost:4200
-
-# Angular Application Structure:
-
-[Angular Application File Structure](https://github.com/RandyDaddis/nested-CSS-Grid-and-Flexbox-Playground/s/spa/src/assets/AngularApplicationStructure.png)
-
