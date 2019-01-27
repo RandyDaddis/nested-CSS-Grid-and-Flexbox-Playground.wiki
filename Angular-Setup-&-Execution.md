@@ -6,11 +6,7 @@
 
     >npm install -g npm
 
-3. Install Angular CLI
-
-<https://cli.angular.io/>
-
-# Install Angular Globally
+3. Install Angular CLI <https://cli.angular.io/>
 
     >npm install -g @angular/cli
 
