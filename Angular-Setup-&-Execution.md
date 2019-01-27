@@ -7,6 +7,7 @@
 3. Install Angular CLI <https://cli.angular.io/>
 
     >npm install -g @angular/cli
+    >	>npm cache verify
 
 4. Create Angular Application
 
