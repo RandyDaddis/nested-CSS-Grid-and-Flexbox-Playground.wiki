@@ -20,8 +20,15 @@ For the benefit of developers who are not familiar with Angular, I would like to
  - this is where components and routing is added to the application.
  - "router-outlet" element - Angular's SPA placeholder
 
+1. Install Node.js
 
-1. Install Angular
+<https://nodejs.org/en/>
+
+2. Install Node Package Manager (NPM):
+
+    >npm install -g npm
+
+3. Install Angular CLI
 
 <https://cli.angular.io/>
 
@@ -29,15 +36,15 @@ For the benefit of developers who are not familiar with Angular, I would like to
 
     npm install -g @angular/cli
 
-2. Create Angular Application
+4. Create Angular Application
 
     'ng new spa --routing'
 
-3. Start Angular Application
+5. Start Angular Application
 
     'ng serve'
 
-4. Browser
+6. Browser
 
     'localhost:4200'
 
