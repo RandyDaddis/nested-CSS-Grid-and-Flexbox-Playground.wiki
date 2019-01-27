@@ -1,6 +1,4 @@
-1. Install Node.js
-
-<https://nodejs.org/en/>
+1. Install Node.js <https://nodejs.org/en/>
 
 2. Install Node Package Manager (NPM):
 
